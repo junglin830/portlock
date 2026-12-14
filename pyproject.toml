@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portlock"
+version = "1.0.0"
+description = "One program, one port: a tiny local port registry for machines where many AI agents start dev servers at once"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [{name = "junglin830"}]
+
+[project.scripts]
+portlock = "portlock:main"
+
+[tool.setuptools]
+py-modules = ["portlock"]
